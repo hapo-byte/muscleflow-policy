@@ -42,8 +42,8 @@ MuscleFlow（以下、「本アプリ」）は、ユーザーのプライバシ�
 
 本アプリに関するお問い合わせは、以下の連絡先までお願いします。
 
-メールアドレス：[your-email@example.com](mailto:your-email@example.com)
+メールアドレス：[muscleflow.support@gmail.com](mailto:muscleflow.support@gmail.com)
 
 ---
 
-制定日：2026年○月○日
+制定日：2026年4月14日
